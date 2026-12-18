@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixelLab | Image Analysis</title><link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brandmark"><i></i><i></i><i></i><i></i></div><div><strong>PixelLab</strong><small>Image analysis workspace</small></div></div>
+  <div class="topactions"><span class="local"><span></span> Local processing</span><button id="upload" class="primary">Open image <span>↑</span></button><input type="file" hidden id="file" accept="image/*,.tif,.tiff,.bmp"></div>
+</header>
+<div class="layout">
+  <aside class="sidebar"><div class="side-label">MODULES</div><nav id="modules"></nav>
+    <div class="side-label samples-label">DEMO IMAGES</div><div class="samples">
+      <button data-sample="peppers.jpg"><img src="/samples/peppers.jpg" alt=""><span>Color peppers<small>Natural photograph</small></span></button>
+      <button data-sample="low_contrast.png"><img src="/samples/low_contrast.png" alt=""><span>Low contrast<small>Degraded photograph</small></span></button>
+      <button data-sample="objects.png"><img src="/samples/objects.png" alt=""><span>Six objects<small>Segmentation target</small></span></button>
+    </div><div class="side-footer">Digital Image Processing<br><b>Emad Alaa Jaber</b></div>
+  </aside>
+  <main>
+    <div class="workspace-head"><div><div id="module-hint" class="kicker">ACQUISITION &amp; CHANNELS</div><h1 id="module-title">Representation</h1></div><div class="filemeta" id="filemeta">Select an image</div></div>
+    <div class="workarea">
+      <section class="preview">
+        <div class="sectionhead"><h2>Image comparison</h2><div class="actions"><button id="reset" class="secondary" disabled>Reset</button><button id="save" class="secondary" disabled>Save result ↓</button></div></div>
+        <div class="image-grid">
+          <article class="image-card"><div class="image-head"><strong><span class="dot original"></span> Original</strong><small id="original-size">—</small></div><div class="stage"><img id="original-img" alt="Original image"></div></article>
+          <article class="image-card"><div class="image-head"><strong><span class="dot processed"></span> Result</strong><small id="result-label">—</small></div><div class="stage"><img id="result-img" alt="Processed image"></div></article>
+        </div>
+        <div class="variant-bar" id="variants"></div>
+        <section class="metrics"><div class="metric"><span>Mean intensity</span><strong id="mean">—</strong><small id="mean-note">Output grayscale</small></div><div class="metric"><span>Std. deviation</span><strong id="std">—</strong><small>Output grayscale</small></div><div class="metric"><span>MSE</span><strong id="mse">—</strong><small>Against original</small></div><div class="metric"><span>PSNR</span><strong id="psnr">—</strong><small>Against original · dB</small></div></section>
+        <div class="lower-grid">
+          <section class="panel histogram"><div class="sectionhead"><h2>Intensity histogram</h2><div class="legend"><span><i></i>Original</span><span><i></i>Result</span></div></div><canvas id="histogram" aria-label="Histogram of original and result" role="img"></canvas><div class="axis"><span>0</span><span>64</span><span>128</span><span>192</span><span>255</span></div></section>
+          <section class="panel details"><h2>Measurements</h2><div id="details"></div></section>
+        </div>
+        <section class="panel" id="objects-panel" hidden><div class="sectionhead"><h2>Detected objects</h2><button class="secondary" id="csv">Export CSV ↓</button></div><div class="scrolltable"><table><thead><tr><th>ID</th><th>Area (px)</th><th>Perimeter (sides)</th><th>X</th><th>Y</th><th>Width</th><th>Height</th></tr></thead><tbody id="object-rows"></tbody></table></div></section>
+      </section>
+      <aside class="control panel">
+        <div class="sectionhead"><h2>Processing controls</h2></div>
+        <label for="algorithm">Algorithm</label><select id="algorithm"></select><p id="description"></p>
+        <label for="source">Input image</label><select id="source"><option value="original">Original image</option><option value="current">Previous result</option></select>
+        <div id="parameters"></div><button class="apply" id="apply" disabled>Apply algorithm <span>→</span></button>
+        <div class="status" id="status" role="status">Load an image to begin.</div>
+        <div class="usage"><b>Processing workflow</b><p>Choose an algorithm and adjust its parameters. Apply to the original or select Previous result to build a sequence, such as adding noise and then removing it.</p></div>
+        <div class="history"><h2>Session history</h2><ol id="history"><li>No operations yet.</li></ol></div>
+      </aside>
+    </div>
+  </main>
+</div><script src="/app.js"></script>
+</body></html>

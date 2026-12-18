@@ -1,0 +1,211 @@
+{
+  "enhancement": {
+    "log": {
+      "mean": 181.997693009735,
+      "variance": 110.03894309585972,
+      "std": 10.489944856664392,
+      "minimum": 159,
+      "maximum": 210,
+      "width": 344,
+      "height": 344,
+      "channels": 1
+    },
+    "stretch": {
+      "mean": 103.8868645213629,
+      "variance": 3542.3314911963566,
+      "std": 59.51748895237732,
+      "minimum": 0,
+      "maximum": 255,
+      "width": 344,
+      "height": 344,
+      "channels": 1
+    },
+    "equalized": {
+      "mean": 131.61808747971875,
+      "variance": 5449.781992340103,
+      "std": 73.82263875221545,
+      "minimum": 0,
+      "maximum": 255,
+      "width": 344,
+      "height": 344,
+      "channels": 1
+    },
+    "original": {
+      "mean": 118.84439223904813,
+      "variance": 204.81857286615934,
+      "std": 14.311483950525862,
+      "minimum": 91,
+      "maximum": 160,
+      "width": 344,
+      "height": 344,
+      "channels": 3
+    }
+  },
+  "gaussian": {
+    "noisy": {
+      "mse": 380.31138102213544,
+      "psnr": 22.329410387664662,
+      "identical": false
+    },
+    "mean": {
+      "mse": 84.6071179707845,
+      "psnr": 28.856734592308307,
+      "identical": false
+    },
+    "median": {
+      "mse": 95.54917907714844,
+      "psnr": 28.328534007567953,
+      "identical": false
+    },
+    "gaussian": {
+      "mse": 75.0237553914388,
+      "psnr": 29.378815614509772,
+      "identical": false
+    },
+    "wiener": {
+      "mse": 72.93830998738606,
+      "psnr": 29.50124664567083,
+      "identical": false
+    }
+  },
+  "impulse": {
+    "noisy": {
+      "mse": 1042.0409456888835,
+      "psnr": 17.951955765134592,
+      "identical": false
+    },
+    "mean": {
+      "mse": 167.8386370340983,
+      "psnr": 25.881884167758965,
+      "identical": false
+    },
+    "median": {
+      "mse": 28.699600219726562,
+      "psnr": 33.55204513735869,
+      "identical": false
+    },
+    "gaussian": {
+      "mse": 127.58690516153972,
+      "psnr": 27.07274257861428,
+      "identical": false
+    },
+    "wiener": {
+      "mse": 326.07371775309247,
+      "psnr": 22.99764565725853,
+      "identical": false
+    }
+  },
+  "edges": {
+    "roberts": [
+      3.371,
+      7.942
+    ],
+    "prewitt": [
+      7.298,
+      9.277
+    ],
+    "sobel": [
+      7.159,
+      9.678
+    ],
+    "laplacian": [
+      4.39,
+      28.642
+    ],
+    "canny": [
+      3.536,
+      3.656
+    ]
+  },
+  "segmentation": {
+    "otsu_threshold": 97,
+    "global_foreground": 62935,
+    "otsu_foreground": 62935,
+    "adaptive_foreground": 29521,
+    "color_foreground": 8144,
+    "objects": [
+      {
+        "area": 8144,
+        "perimeter": 408,
+        "x": 42,
+        "y": 42,
+        "width": 102,
+        "height": 102
+      },
+      {
+        "area": 7228,
+        "perimeter": 484,
+        "x": 403,
+        "y": 42,
+        "width": 138,
+        "height": 104
+      },
+      {
+        "area": 9434,
+        "perimeter": 390,
+        "x": 215,
+        "y": 52,
+        "width": 106,
+        "height": 89
+      },
+      {
+        "area": 14547,
+        "perimeter": 586,
+        "x": 390,
+        "y": 222,
+        "width": 159,
+        "height": 134
+      },
+      {
+        "area": 10306,
+        "perimeter": 462,
+        "x": 243,
+        "y": 231,
+        "width": 101,
+        "height": 130
+      },
+      {
+        "area": 13276,
+        "perimeter": 466,
+        "x": 58,
+        "y": 235,
+        "width": 116,
+        "height": 117
+      }
+    ]
+  },
+  "hsi_roundtrip": {
+    "mse": 0.0,
+    "psnr": null,
+    "identical": true
+  },
+  "jpeg": [
+    {
+      "quality": 20,
+      "bytes": 14655,
+      "original_bytes": 73035,
+      "ratio": 4.983623336745138,
+      "mse": 74.7349459330241,
+      "psnr": 29.3955663620117,
+      "identical": false
+    },
+    {
+      "quality": 50,
+      "bytes": 26131,
+      "original_bytes": 73035,
+      "ratio": 2.7949561823121964,
+      "mse": 39.47502517700195,
+      "psnr": 32.1675794519633,
+      "identical": false
+    },
+    {
+      "quality": 90,
+      "bytes": 80010,
+      "original_bytes": 73035,
+      "ratio": 0.9128233970753655,
+      "mse": 1.49560546875,
+      "psnr": 46.382633163651306,
+      "identical": false
+    }
+  ]
+}

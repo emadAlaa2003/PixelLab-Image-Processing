@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: pixellab-image-processing
+    runtime: python
+    plan: free
+    buildCommand: python -m pip install -r requirements.txt
+    startCommand: python main.py --host 0.0.0.0 --no-browser
+    healthCheckPath: /health
+    envVars:
+      - key: PIXELLAB_HOSTED
+        value: "1"
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"

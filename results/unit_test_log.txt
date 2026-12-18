@@ -1,0 +1,38 @@
+test_adaptive (test_core.NumericalTests.test_adaptive) ... ok
+test_all_catalog_operations (test_core.NumericalTests.test_all_catalog_operations) ... ok
+test_api (test_core.NumericalTests.test_api) ... ok
+test_bad_parameter (test_core.NumericalTests.test_bad_parameter) ... ok
+test_color_hue_wrap (test_core.NumericalTests.test_color_hue_wrap) ... ok
+test_complement (test_core.NumericalTests.test_complement) ... ok
+test_connectivity (test_core.NumericalTests.test_connectivity) ... ok
+test_constants (test_core.NumericalTests.test_constants) ... ok
+test_demo_objects (test_core.NumericalTests.test_demo_objects) ... ok
+test_edge_constant (test_core.NumericalTests.test_edge_constant) ... ok
+test_edge_step (test_core.NumericalTests.test_edge_step) ... ok
+test_equalize (test_core.NumericalTests.test_equalize) ... ok
+test_formats (test_core.NumericalTests.test_formats) ... ok
+test_gaussian_normalized (test_core.NumericalTests.test_gaussian_normalized) ... ok
+test_global (test_core.NumericalTests.test_global) ... ok
+test_histogram (test_core.NumericalTests.test_histogram) ... ok
+test_hsi_primary_colors (test_core.NumericalTests.test_hsi_primary_colors) ... ok
+test_hsi_random_roundtrip (test_core.NumericalTests.test_hsi_random_roundtrip) ... ok
+test_invalid_canny (test_core.NumericalTests.test_invalid_canny) ... ok
+test_jpeg (test_core.NumericalTests.test_jpeg) ... ok
+test_log_endpoints (test_core.NumericalTests.test_log_endpoints) ... ok
+test_luma (test_core.NumericalTests.test_luma) ... ok
+test_mean_integral (test_core.NumericalTests.test_mean_integral) ... ok
+test_median_impulse (test_core.NumericalTests.test_median_impulse) ... ok
+test_metrics (test_core.NumericalTests.test_metrics) ... ok
+test_noise_reproducible (test_core.NumericalTests.test_noise_reproducible) ... ok
+test_otsu_bimodal (test_core.NumericalTests.test_otsu_bimodal) ... ok
+test_rgb_grayscale_roundtrip (test_core.NumericalTests.test_rgb_grayscale_roundtrip) ... ok
+test_shape_geometry (test_core.NumericalTests.test_shape_geometry) ... ok
+test_stretch (test_core.NumericalTests.test_stretch) ... ok
+test_routes (test_http.HttpTests.test_routes) ... ok
+test_upload_chain_download (test_http.HttpTests.test_upload_chain_download) ... ok
+test_validation_error (test_http.HttpTests.test_validation_error) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 1.451s
+
+OK
